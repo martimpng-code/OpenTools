@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OpenTools — pequenas ferramentas gratuitas que funcionam diretamente no teu navegador.">
+  <meta name="theme-color" content="#101827">
+  <title>OpenTools — ferramentas simples, abertas e gratuitas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="OpenTools início"><span class="brand-mark">O</span> OpenTools</a>
+    <span class="top-note">Gratuito · Open source · Sem registo</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">PEQUENAS FERRAMENTAS, GRANDES AJUDAS</p>
+      <h1>O teu espaço de<br><span>ferramentas simples.</span></h1>
+      <p class="intro-copy">Utilitários rápidos para tarefas do dia a dia. Tudo acontece localmente no teu navegador — o teu texto não é enviado para lado nenhum.</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="text-tools-title">
+      <div class="card-heading">
+        <div>
+          <p class="eyebrow">01 / TEXTO</p>
+          <h2 id="text-tools-title">Text Toolkit</h2>
+        </div>
+        <span class="status"><span></span> A funcionar no teu dispositivo</span>
+      </div>
+
+      <label for="text-input">O teu texto</label>
+      <textarea id="text-input" placeholder="Escreve ou cola aqui o teu texto..." spellcheck="true"></textarea>
+
+      <div class="stats" aria-live="polite">
+        <div><strong id="words">0</strong><span>Palavras</span></div>
+        <div><strong id="characters">0</strong><span>Caracteres</span></div>
+        <div><strong id="characters-no-space">0</strong><span>Sem espaços</span></div>
+        <div><strong id="reading-time">0 min</strong><span>Leitura estimada</span></div>
+      </div>
+
+      <div class="actions">
+        <button type="button" data-action="upper">MAIÚSCULAS</button>
+        <button type="button" data-action="lower">minúsculas</button>
+        <button type="button" data-action="trim">Limpar espaços</button>
+        <button type="button" class="secondary" id="copy-button">Copiar texto</button>
+        <button type="button" class="quiet" id="clear-button">Limpar tudo</button>
+      </div>
+      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="about">
+      <div class="about-icon">✳</div>
+      <div>
+        <h2>Privacidade por defeito.</h2>
+        <p>O OpenTools não precisa de conta, não usa cookies de análise e não envia o conteúdo do texto para um servidor.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Feito para ser útil. Feito para ser aberto.</span>
+    <span>OpenTools · <span id="year"></span></span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
